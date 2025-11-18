@@ -5,3 +5,8 @@ void main() {
 String animal() {
   return "dog";
 }
+
+int add() {
+  int sum = 1 + 2;
+  return sum;
+}
