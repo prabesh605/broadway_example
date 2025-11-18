@@ -1,1 +1,3 @@
 class SecondFile {}
+
+class data {}
